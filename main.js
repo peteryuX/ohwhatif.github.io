@@ -15,11 +15,12 @@
       spectrumNavLabel: "作品快速導覽",
       langGroupLabel: "切換語言",
       windTriggerLabel: "幫天空裡的發條雲上發條",
-      heroTagline: "轉兩圈，放它自己飄。",
-      heroStory:
-        "把生活裡冒出來的「如果⋯⋯」，做成不用登入的小工具。點一下天上那朵雲，幫它上兩圈發條。",
-      liveSectionLabel: "正在天上飄的作品",
-      liveSectionHint: "點擊下方可收合這朵雲的起心動念",
+      heroLine1: "如果做出來",
+      heroPunct1: "，",
+      heroLine2: "應該很好玩",
+      heroPunct2: "。",
+      heroWindCue: "點一下那朵雲",
+      liveSectionLabel: "玩玩看",
       liveBadge: "已上線",
       auroraTitle: "極光即時雷達",
       auroraSummary: "看今晚北歐有沒有極光，值不值得出門吹風。",
@@ -37,9 +38,8 @@
       spotVerify: "每日儀器驗證",
       notePromptLive: "零下十度那一晚發生了什麼",
       auroraOrigin:
-        "在零下十度的北歐夜裡，開了五個氣象分頁還是拿不定主意要不要出門。後來才懂，追極光最關鍵的往往不是 Kp 指數，而是頭頂哪裡剛好開出雲洞。如果把晴空、黑夜和太陽風揉成三秒看懂的畫面呢？第一朵雲就是這樣飄起來的。",
-      upcomingSectionLabel: "正在上發條的三個點子",
-      upcomingSectionHint: "點開每一張卡片，讀讀背後的起心動念",
+        "在零下十度的北歐夜裡，開了五個氣象分頁還是拿不定主意要不要出門。後來才懂，追極光最關鍵的往往不是 Kp 指數，而是頭頂哪裡剛好開出雲洞。如果把晴空、黑夜和太陽風揉成三秒看懂的畫面呢？第一個作品就是這樣開始的。",
+      upcomingSectionLabel: "還在想",
       statusProgress: "整理中",
       statusProto: "原型設計中",
       statusBeta: "內測微調中",
@@ -49,7 +49,7 @@
       notePromptPsych: "為什麼只留這 30 秒",
       notePromptMusic: "沒有鼓手時發生了什麼",
       notePromptGame: "為什麼想做反其道的小遊戲",
-      lifeTitle: "生活成分表",
+      lifeTitle: "日常成分表",
       lifeSummary:
         "日常背後的小字，查給你看——90 秒就能滑完的互動小刊物。",
       lifeOrigin:
@@ -58,7 +58,7 @@
       psychSummary: "不填量表、不貼標籤，30 秒把看不見的狀態變成畫面。",
       psychOrigin:
         "現在多數 App 忙著搶注意力、把人留在螢幕前。我們想反過來試試：如果一個非醫療、零紀錄的小實驗，只在腦袋太吵或兩個人話卡住的那 30 秒，幫你把看不見的狀態變成手摸得到的畫面，然後安靜送你放下手機回到生活呢？",
-      musicTitle: "音樂 · Pocket Drummer",
+      musicTitle: "Pocket Drummer",
       musicSummary: "開啟即可聽音對拍，內建 36 組現代與經典節奏、10 套鼓組，還有盲拍與音準雙挑戰。",
       musicCta: "開始演奏",
       drumBlindChallenge: "盲拍挑戰",
@@ -85,18 +85,19 @@
       footerNote: "© 2026 OhWhatIf · 零 Cookie · 僅匿名計次，不追蹤個人",
       pageTitle: "OhWhatIf｜極光即時雷達、Pocket Drummer 與零追蹤免費網頁工具",
       metaDescription:
-        "OhWhatIf — 轉兩圈，放它自己飄。把生活中的「如果⋯⋯」做成不用登入的小工具：已上線極光即時雷達與 Pocket Drummer 離線即時鼓組伴奏（含盲拍與音準挑戰），持續醞釀生活成分表、心理與關係與小遊戲。"
+        "OhWhatIf — 如果做出來，應該很好玩。免登入、零 Cookie 的免費網頁工具：已上線極光即時雷達與 Pocket Drummer 離線即時鼓組伴奏（含盲拍與音準挑戰），還有日常成分表、心理與關係與小遊戲。"
     },
     en: {
       skipLink: "Skip to main content",
       spectrumNavLabel: "Jump to a project",
       langGroupLabel: "Switch language",
       windTriggerLabel: "Wind the cloud in the sky",
-      heroTagline: "Wind it twice. Let it drift.",
-      heroStory:
-        "Tiny, ad-free web tools born from everyday \u201cwhat if\u201d moments. Tap the cloud above to wind it twice.",
-      liveSectionLabel: "Already in the sky",
-      liveSectionHint: "Read the note behind how this started",
+      heroLine1: "What if we made it",
+      heroPunct1: ",",
+      heroLine2: "just for fun",
+      heroPunct2: "?",
+      heroWindCue: "Tap the cloud",
+      liveSectionLabel: "Play",
       liveBadge: "Live",
       auroraTitle: "Nordic Aurora Radar",
       auroraSummary:
@@ -116,8 +117,7 @@
       notePromptLive: "The -10°C night behind this",
       auroraOrigin:
         "Standing outside in -10°C Nordic wind with five weather tabs open, still guessing whether to head out. Turned out clear skies matter far more than the Kp number, so I built one calm page to answer the only question that counts: should I step outside tonight?",
-      upcomingSectionLabel: "Three more winding up",
-      upcomingSectionHint: "Open any card to read the thought behind it",
+      upcomingSectionLabel: "Brewing",
       statusProgress: "In Progress",
       statusProto: "Prototyping",
       statusBeta: "Private Beta",
@@ -127,7 +127,7 @@
       notePromptPsych: "Why only 30 quiet seconds",
       notePromptMusic: "When there’s no drummer",
       notePromptGame: "Why games without streaks",
-      lifeTitle: "Life Ingredients",
+      lifeTitle: "Everyday Specs",
       lifeSummary:
         "The fine print behind everyday life, distilled into interactive 90-second reads.",
       lifeOrigin:
@@ -137,7 +137,7 @@
         "No quizzes or clinical labels. Just 30 quiet seconds to make an unseen state tangible.",
       psychOrigin:
         "Most apps fight to keep you scrolling. What if a non-medical, zero-log tool did the opposite: stepping in only for the 30 seconds when your head gets loud or a conversation stalls, turning an unseen state into something your hands can feel, then quietly sending you back to real life?",
-      musicTitle: "Music · Pocket Drummer",
+      musicTitle: "Pocket Drummer",
       musicSummary:
         "Open it for real-time beat detection, 36 modern & studio grooves, 10 drum kits, plus Blind Beat & Pitch Run challenges.",
       musicCta: "Start Playing",
@@ -166,14 +166,14 @@
       footerNote: "© 2026 OhWhatIf · Zero cookies · Cookieless aggregate counts only",
       pageTitle: "OhWhatIf — Nordic Aurora Radar, Pocket Drummer & Quiet Web Tools",
       metaDescription:
-        "OhWhatIf: Wind it twice. Let it drift. Tiny, ad-free web tools born from everyday what-if moments. Live: Nordic Aurora Radar and Pocket Drummer (offline session drummer with Blind Beat & Pitch Run challenges). In progress: Life Ingredients, Psychology & Relations, and Mini-Games."
+        "OhWhatIf: What if we made it, just for fun? Free, zero-cookie web tools & toys. Live: Nordic Aurora Radar and Pocket Drummer (offline session drummer with Blind Beat & Pitch Run challenges). Brewing: Everyday Specs, Psychology & Relations, and Mini-Games."
     }
   };
 
   var WORK_TITLE_KEYS = ["auroraTitle", "lifeTitle", "psychTitle", "musicTitle", "gameTitle"];
   var WORK_ACCENTS = [
     [0.23, 0.84, 0.75], /* Aurora (#3ad6be) */
-    [0.66, 0.91, 0.53], /* 生活成分表 (#a9e886) */
+    [0.66, 0.91, 0.53], /* 日常成分表 (#a9e886) */
     [0.94, 0.49, 0.39], /* Psychology & Relations (#f07c64) */
     [0.33, 0.56, 0.96], /* Music (#5590f5) */
     [0.94, 0.72, 0.35]  /* Mini-Games (#f0b758) */

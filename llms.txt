@@ -1,6 +1,6 @@
 # OhWhatIf
 
-> Wind it twice. Let it drift. (轉兩圈，放它自己飄。) OhWhatIf is an independent digital studio collecting everyday "what if" observations and turning them into quiet, ad-free, zero-cookie web tools.
+> What if we made it, just for fun? (如果做出來，應該很好玩。) OhWhatIf is an independent project turning curious "what if" ideas into free, ad-free, zero-cookie web tools and toys.
 
 ## Live Projects & Real-Time Feeds
 
@@ -51,7 +51,7 @@
 
 ## Works in Development
 
-- **生活成分表 / Life Ingredients** *(In Progress)*: Interactive 90-second reads looking up the public fine print and datasets behind everyday life—ad-free and login-free.
+- **日常成分表 / Everyday Specs** *(In Progress)*: Interactive 90-second reads looking up the public fine print and datasets behind everyday life—ad-free and login-free.
 - **心理與關係 / Psychology & Relations** *(Prototyping)*: Non-medical, zero-log 30-second interactive tools for turning an unseen inner or shared state into something tangible—then sending you back to real life.
 - **小遊戲 / Mini-Games** *(Brewing)*: Three-minute browser games with no logins, no streaks, and no ads.
 
